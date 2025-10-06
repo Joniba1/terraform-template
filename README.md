@@ -11,11 +11,9 @@ The included `.devcontainer/devcontainer.json` is configured with:
 
 Before you begin, ensure the following tools are installed on your system:
 
-- [Docker Desktop](https://www.docker.com/products/docker-desktop) – for running containerized development environments
-- [Visual Studio Code](https://code.visualstudio.com/) – as your IDE
-- [Dev Containers Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) – to run the Terraform environment in an isolated container
-- [direnv](https://direnv.net/) – load environment variables from `.envrc`
-
+- [Docker Desktop](https://www.docker.com/products/docker-desktop)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Dev Containers Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
 
 ## Project Structure
 
@@ -38,3 +36,4 @@ Project/
 │       └── variables.tf
 ├── modules/
 ```
+
